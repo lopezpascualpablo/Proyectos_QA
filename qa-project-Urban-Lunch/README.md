@@ -133,10 +133,6 @@ de permisos y las condiciones negativas en aplicaciones móviles.
 La documentación del proyecto se encuentra disponible en
 el siguiente archivo:
 
-- [Casos de prueba y documentación de Urban.Lunch](./evidencias/Pablo%20Lopez%20Pascual%20Urban%20Luch.xlsx)
-
-También se puede consultar el directorio completo:
-
 - [Evidencias del proyecto](./evidencias/)
 
 ## Instrucciones para realizar las pruebas
