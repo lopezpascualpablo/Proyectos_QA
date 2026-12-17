@@ -1,0 +1,16 @@
+# Configuración de PyCharm
+.idea/
+
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de pytest
+.pytest_cache/
+
+# Variables de entorno
+.env
