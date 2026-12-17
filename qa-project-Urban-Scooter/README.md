@@ -275,9 +275,7 @@ qa-project-Urban-Scooter/
 La documentación del proyecto final, los casos de prueba y los
 resultados se encuentran disponibles en el siguiente directorio:
 
-- [Evidencias del proyecto Urban Scooter](./evidencias/)
-
-- [Documentación del proyecto final](./evidencias/Pablo%20Lopez%20Pascual%20%E2%80%94%20Proyecto%20General.xlsx)
+- [Documentacion y evidencias del proyecto Urban Scooter](./evidencias/)
 
 ## Instrucciones para realizar las pruebas
 
