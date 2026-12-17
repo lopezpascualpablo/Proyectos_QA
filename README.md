@@ -11,13 +11,35 @@ requerimientos funcionales, desarrollo con Java, pruebas unitarias,
 validación de funcionalidades, servicios web y mantenimiento
 de bases de datos mediante SQL y PL/SQL.
 
-Actualmente, mi orientación profesional está enfocada en QA
-Engineering, pruebas funcionales, automatización de pruebas,
-testing de API REST y aseguramiento de calidad de software.
-
 Este portafolio reúne los proyectos académicos desarrollados
 durante mi formación y demuestra mis competencias en el análisis,
 diseño, ejecución y documentación de pruebas de software.
+
+## Perfil profesional
+
+Mi experiencia previa como Analista Programador, combinada con
+mi formación en QA Engineering, me permite comprender las
+aplicaciones desde una perspectiva tanto de desarrollo como de
+aseguramiento de calidad.
+
+Cuento con conocimientos en análisis de requerimientos,
+pruebas funcionales, automatización de pruebas web, testing de
+API REST y validación de información en bases de datos.
+
+Mi objetivo profesional es contribuir a la calidad, estabilidad
+y confiabilidad de aplicaciones y sistemas de software en
+diferentes industrias y entornos tecnológicos.
+
+### Áreas de interés profesional
+
+- QA Engineer.
+- QA Analyst.
+- Software Tester.
+- QA Automation Engineer.
+- Testing funcional y automatizado.
+- Testing de aplicaciones web y móviles.
+- Testing de APIs y servicios back-end.
+- Aseguramiento de calidad de productos digitales.
 
 ## Habilidades técnicas
 
@@ -79,6 +101,15 @@ El proyecto incluye análisis de requisitos, mapas mentales,
 listas de comprobación, casos de prueba, validación de datos
 y documentación de defectos.
 
+**Competencias demostradas:**
+
+- Análisis de requisitos funcionales.
+- Testing web y móvil.
+- Validación de API REST.
+- Consultas SQL.
+- Diseño de casos de prueba.
+- Identificación y reporte de defectos.
+
 [Consultar proyecto Urban Scooter](./qa-project-Urban-Scooter/)
 
 ### 2. Urban Routes — Testing funcional y automatización web
@@ -90,6 +121,15 @@ y solicitud de taxis.
 Incluye diseño de casos de prueba, validación de formularios,
 reporte de defectos y desarrollo de scripts automatizados
 mediante Python, Selenium WebDriver, pytest y Page Object Model.
+
+**Competencias demostradas:**
+
+- Testing funcional manual.
+- Diseño de escenarios de prueba.
+- Automatización de pruebas web.
+- Implementación de Page Object Model.
+- Manejo de localizadores y esperas explícitas.
+- Validación de resultados mediante aserciones.
 
 [Consultar proyecto Urban Routes](./qa-project-Urban-Routes-es/)
 
@@ -105,6 +145,15 @@ Durante la ejecución documentada se obtuvieron cinco pruebas
 exitosas y cuatro fallidas, identificando comportamientos
 incorrectos en las validaciones de datos de entrada.
 
+**Competencias demostradas:**
+
+- Testing de API REST.
+- Automatización con Python y pytest.
+- Consumo de servicios HTTP.
+- Manejo de tokens de autenticación.
+- Validación de respuestas JSON.
+- Pruebas positivas y negativas.
+
 [Consultar proyecto Urban Grocers](./qa-project-Urban-Grocers-app-es/)
 
 ### 4. Urban.Lunch — Testing de aplicaciones móviles
@@ -114,6 +163,15 @@ la selección y solicitud de alimentos.
 
 Incluye validación de interfaces, navegación, flujo de pedidos,
 permisos de geolocalización y documentación de incidencias.
+
+**Competencias demostradas:**
+
+- Testing manual de aplicaciones móviles.
+- Configuración de emuladores Android.
+- Validación de interfaces.
+- Análisis de registros mediante Logcat.
+- Identificación y documentación de defectos.
+- Validación de permisos del dispositivo.
 
 [Consultar proyecto Urban.Lunch](./qa-project-Urban-Lunch/)
 
@@ -132,39 +190,29 @@ Proyectos_QA/
 Cada proyecto cuenta con documentación independiente que permite
 consultar:
 
+- Descripción y objetivo del proyecto.
 - Herramientas y tecnologías utilizadas.
 - Contribución personal.
 - Alcance y estrategias de prueba.
 - Escenarios evaluados.
-
 - Resultados obtenidos.
 - Código fuente y evidencias disponibles.
 - Instrucciones de ejecución, cuando corresponde.
 
-## Perfil profesional
+## Formación académica y profesional
 
-Mi experiencia previa en el desarrollo de sistemas bancarios,
-combinada con mi formación en QA Engineering, me permite
+### Ingeniería en Sistemas Computacionales
 
-comprender las aplicaciones desde una perspectiva tanto
-de desarrollo como de aseguramiento de calidad.
+Tecnológico de Estudios Superiores de Jocotitlán.
 
-Mis principales áreas de interés profesional son:
+### QA Engineering
 
-- QA Engineer.
-- QA Analyst.
-- Software Tester.
-- QA Automation Engineer.
-- Testing de aplicaciones bancarias y financieras.
+TripleTen.
 
-## Formación
-
-- Ingeniería en Sistemas Computacionales.
-
-  Tecnológico de Estudios Superiores de Jocotitlán.
-
-- QA Engineering.
-  TripleTen.
+Formación práctica en aseguramiento de calidad de software,
+pruebas funcionales, testing web y móvil, diseño de casos
+de prueba, automatización, testing de API REST
+y validación de información mediante SQL.
 
 ## Contacto
 
